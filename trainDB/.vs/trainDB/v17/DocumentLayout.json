@@ -1,0 +1,225 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\authentication\\authconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\authentication\\authconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\authentication\\apikeyauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\authentication\\apikeyauthmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\controllers\\passengercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\controllers\\passengercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\models\\traincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\models\\traincontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\models\\passenger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\migrations\\20251017041727_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\migrations\\20251017041727_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\migrations\\traincontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\migrations\\traincontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|e:\\project-two\\enterprise-project\\trainapp\\traindb\\traindb\\traindb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{06DA5497-3801-4E18-929B-ED1804EF18ED}|trainDB\\trainDB.csproj|solutionrelative:traindb\\traindb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PassengerController.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Controllers\\PassengerController.cs",
+              "RelativeDocumentMoniker": "trainDB\\Controllers\\PassengerController.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Controllers\\PassengerController.cs",
+              "RelativeToolTip": "trainDB\\Controllers\\PassengerController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:20:59.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiKeyAuthMiddleware.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "RelativeDocumentMoniker": "trainDB\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "RelativeToolTip": "trainDB\\Authentication\\ApiKeyAuthMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:43:20.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthConstants.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Authentication\\AuthConstants.cs",
+              "RelativeDocumentMoniker": "trainDB\\Authentication\\AuthConstants.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Authentication\\AuthConstants.cs",
+              "RelativeToolTip": "trainDB\\Authentication\\AuthConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T15:38:28.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\appsettings.json",
+              "RelativeDocumentMoniker": "trainDB\\appsettings.json",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\appsettings.json",
+              "RelativeToolTip": "trainDB\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-17T04:10:35.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TrainContext.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Models\\TrainContext.cs",
+              "RelativeDocumentMoniker": "trainDB\\Models\\TrainContext.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Models\\TrainContext.cs",
+              "RelativeToolTip": "trainDB\\Models\\TrainContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:10:49.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Passenger.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Models\\Passenger.cs",
+              "RelativeDocumentMoniker": "trainDB\\Models\\Passenger.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Models\\Passenger.cs",
+              "RelativeToolTip": "trainDB\\Models\\Passenger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:06:19.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Program.cs",
+              "RelativeDocumentMoniker": "trainDB\\Program.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Program.cs",
+              "RelativeToolTip": "trainDB\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:12:59.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "trainDB\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "trainDB\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:23:32.578Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251017041727_InitialCreate.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Migrations\\20251017041727_InitialCreate.cs",
+              "RelativeDocumentMoniker": "trainDB\\Migrations\\20251017041727_InitialCreate.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Migrations\\20251017041727_InitialCreate.cs",
+              "RelativeToolTip": "trainDB\\Migrations\\20251017041727_InitialCreate.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T04:17:27.418Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "trainDB\\WeatherForecast.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\WeatherForecast.cs",
+              "RelativeToolTip": "trainDB\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T08:36:43.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TrainContextModelSnapshot.cs",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Migrations\\TrainContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "trainDB\\Migrations\\TrainContextModelSnapshot.cs",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\Migrations\\TrainContextModelSnapshot.cs",
+              "RelativeToolTip": "trainDB\\Migrations\\TrainContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T09:39:35.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "trainDB.http",
+              "DocumentMoniker": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\trainDB.http",
+              "RelativeDocumentMoniker": "trainDB\\trainDB.http",
+              "ToolTip": "E:\\Project-Two\\enterprise-project\\trainapp\\trainDB\\trainDB\\trainDB.http",
+              "RelativeToolTip": "trainDB\\trainDB.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-17T04:12:59.775Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

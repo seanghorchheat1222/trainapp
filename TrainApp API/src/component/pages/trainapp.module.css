@@ -1,0 +1,272 @@
+:root{
+  color: rgb(255, 255, 255);
+  color: #0D767D;
+}
+
+.formbgouter{
+  background-color: #0D767D;
+  padding: 0.5rem;
+  border-radius: 7px;
+  margin-top: 0.5rem;
+  margin-bottom: 5rem;
+}
+
+.formbginter{
+  background-color: #0D767D;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+.formbginter div h1{
+  font-size: 48px;
+  margin-bottom: 2rem;
+  font-weight: bolder;
+  color: rgb(255, 255, 255);
+}
+
+form .inputfield{
+margin-bottom: 0.5rem;
+}
+
+
+form .inputfield label{
+color: rgb(255, 255, 255);
+margin-bottom: 0.5rem;
+}
+
+form .inputfield input{
+border: none;
+outline: none;
+border-radius: 7px;
+height: 40px;
+padding-left: 0.5rem;;
+}
+
+.btnAdd button{
+background-color: #1B872F;
+color: rgb(255, 255, 255);
+width: 70px;
+height: 40px;
+border: none;
+width: 140px;
+font-weight: bolder;
+border-radius: 7px;
+margin-top: 1rem;
+display: none;
+}
+
+.btnAdd.active button{
+  display: block;
+}
+
+.formgroupbutton{
+  gap: 1rem;
+  justify-content: end;
+  display: none;
+}
+
+.formgroupbutton.active{
+  display: flex;
+}
+
+
+
+.btnUpdate button{
+background-color: #1B872F;
+color: rgb(255, 255, 255);
+width: 70px;
+height: 40px;
+border: none;
+width: 140px;
+font-weight: bolder;
+border-radius: 7px;
+margin-top: 1rem;
+}
+
+
+.btnCancel button{
+background-color: #920C0C;
+color: rgb(255, 255, 255);
+width: 70px;
+height: 40px;
+border: none;
+width: 140px;
+font-weight: bolder;
+border-radius: 7px;
+margin-top: 1rem;
+}
+
+
+.txtsearchouter{
+  background-color: #0D767D;
+  padding: 0.5rem;
+  border-radius: 7px;
+  margin-top: 2rem;
+}
+
+.txtsearchinter{
+  background-color: #0D767D;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 0.5rem;
+  border-radius: 5px;
+  height: 55px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.txtSearch{
+  width: 100%;
+  position: relative;
+}
+
+
+.txtSearch .searchicon img{
+ width: 30px;
+ position: absolute;
+ margin-top: 0.2rem;
+}
+
+.txtSearch input{
+ left: 4%;
+ position: absolute;
+ width: 85%;
+ height: 40px;
+ border: none;
+ background: none;
+ color: rgb(255, 255, 255);
+ outline: none;
+}
+
+.txtSearch input::placeholder{
+   color: rgb(255, 255, 255, 0.5);
+}
+
+.btnSearch{
+ margin-top: 0.2rem;
+ width: 80px;
+ height: 35px;
+ border: none;
+ background-color: #ffffff;
+ font-weight: bolder;
+ color: rgb(0, 0, 0);
+ border-radius: 7px;
+}
+
+@media screen and (max-width: 991.5px){
+.txtSearch input{
+ width: 80%;
+ height: 40px;
+ border: none;
+ background: none;
+ color: rgb(255, 255, 255);
+ outline: none;
+
+}
+
+.txtSearch .searchicon img{
+ width: 25px;
+ position: absolute;
+ margin-top: 0.4rem;
+}
+}
+
+@media screen and (max-width: 768.5px){
+.txtSearch input{
+ left: 7%;
+  width: 75%;
+ height: 40px;
+ border: none;
+ background: none;
+ color: rgb(255, 255, 255);
+ outline: none;
+
+}
+
+.txtSearch .searchicon img{
+ width: 25px;
+ position: absolute;
+ margin-top: 0.4rem;
+}
+}
+
+@media screen and (max-width: 576.5px){
+.txtSearch input{
+ left: 7%;
+   width: 65%;
+ height: 40px;
+ border: none;
+ background: none;
+ color: rgb(255, 255, 255);
+ outline: none;
+
+}
+
+.txtSearch .searchicon img{
+ width: 25px;
+ position: absolute;
+ margin-top: 0.4rem;
+}
+}
+
+
+
+.tableouter{
+   background-color: #0D767D;
+  padding: 0.5rem;
+  border-radius: 7px;
+  margin-top: 0.5rem;
+}
+
+.tableinter{
+  background-color: #0D767D;
+  border: 1px solid rgb(255, 255, 255);
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+table{
+  border-collapse: collapse;
+  width: 100%;
+  color: rgb(255, 255, 255);
+  font-weight: 400;
+}
+
+thead tr{
+ text-align: center;
+ font-weight: 400;
+}
+
+tbody tr{
+ text-align: center;
+}
+
+.tbodygroupbutton{
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem
+}
+
+.tbodygroupbutton .btnEdit button{
+ width: 80px;
+ height: 35px;
+ border: none;
+ background-color: #AF7523;
+ font-weight: bolder;
+ color: rgb(255, 255, 255);
+ border-radius: 7px;
+}
+
+.tbodygroupbutton .btnDelete button{
+ width: 80px;
+ height: 35px;
+ border: none;
+ background-color: #920C0C;
+ font-weight: bolder;
+ color: rgb(255, 255, 255);
+ border-radius: 7px;
+}
+
+

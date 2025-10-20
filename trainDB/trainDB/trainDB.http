@@ -1,0 +1,6 @@
+@trainDB_HostAddress = http://localhost:5110
+
+GET {{trainDB_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
